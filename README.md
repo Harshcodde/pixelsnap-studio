@@ -59,7 +59,7 @@ Download directly from [**GitHub Releases**](https://github.com/Harshcodde/pixel
 
 | File | Size | SHA-256 |
 |---|---:|---|
-| `PixelSnapStudio.exe` | `62.62 MB` | `D7EA5BAF9C773E2598156505BE641DC8D3E7C72FF58F399885168ECC28A23A00` |
+| `PixelSnapStudio.exe` | `36.14 MB` | `4A72B44D7C1D0521EB4EA1258DCD4A741B66BE40898AFB3A0CE56433F4A8888C` |
 
 > **Requirement:** Local install of free [Blender](https://www.blender.org/) (`3.x`, `4.x`, or `5.x` — auto-detected on startup).
 
