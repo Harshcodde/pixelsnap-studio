@@ -1,79 +1,55 @@
 <div align="center">
-  <img src="docs/itch_cover.png" alt="PixelSnap Studio — 1-Click 3D to Pixel Art & 2D Normal Maps" width="630" />
+  <img src="docs/pixelsnap_v11_demo.gif" alt="PixelSnap Studio v1.1 Live 2D Normal-Map Light Demo" width="100%" />
 
-  <h1>PixelSnap Studio v1.0.0</h1>
-  <p><strong>Turn Any 3D Model (.blend, .fbx, .glb, .obj) into Crisp Pixel-Art Sprite Sheets, 2D Normal Maps &amp; 360° Turntable GIFs — in One Click.</strong></p>
+  # PixelSnap Studio v1.1
+
+  **1-Click 3D Models → Crisp Pixel Art Sprite Sheets, Live 2D Dynamic Lighting & 2D Normal Maps**
 
   <p>
-    <a href="https://harshcodde.itch.io/pixelsnap-studio">
-      <img src="https://img.shields.io/badge/Download%20Free-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Download on itch.io" />
-    </a>
-    <a href="https://github.com/Harshcodde/pixelsnap-studio/releases/tag/v1.0.0">
-      <img src="https://img.shields.io/badge/Windows%20.exe-v1.0.0-38BDF8?style=for-the-badge&logo=windows&logoColor=white" alt="GitHub Releases v1.0.0" />
-    </a>
+    <a href="https://harshcodde.itch.io/pixelsnap-studio"><strong>Download on itch.io (Free)</strong></a> ·
+    <a href="https://github.com/Harshcodde/pixelsnap-studio/releases/tag/v1.1.0"><strong>Download v1.1.0 on GitHub</strong></a> ·
+    <a href="https://harshcodde.itch.io/"><strong>All Harshcodde Tools &amp; 3D Packs</strong></a>
   </p>
 </div>
 
 ---
 
-## Clean macOS-Style Studio Interface
-
-<div align="center">
-  <img src="docs/preview_ui.png" alt="PixelSnap Studio Live Interface" width="100%" />
-</div>
-
-## Multi-Model Results (Zero Manual Tweaks)
-
-Drop vehicles, buildings, props, or animated characters — **PixelSnap Studio** automatically frames your model, renders studio-lit base passes headlessly through local Blender (`3.x – 5.2`), and lets you tweak pixel style live in milliseconds:
-
-<div align="center">
-  <img src="docs/preview_results.png" alt="4-Model 3D to Pixel Art & 2D Normal Map Showcase" width="100%" />
-</div>
-
-### Holds Up Even at 3× Integer Zoom (Live Shading Styles)
-
-Switch live between **Pixel Art** (normal-guided edge-preserving cluster cleanup + hue-shifted cel ramps), **Flat Toon** (bold GBA/Into-the-Breach cel shading), and **HD-2D** (micro-textured detail) without re-rendering Blender:
-
-<div align="center">
-  <img src="docs/preview_zoom_styles.png" alt="3x Integer Zoom Shading Comparison" width="100%" />
-</div>
+## What's New in v1.1
+- **Live Interactive 2D Normal-Map Light Preview (`2D Light` tab):** Move your mouse over your pixel sprite (or toggle **Auto-Orbit**) to test real-time 2D dynamic lighting with **Torch**, **Moon**, **Neon**, and **White** presets right inside the app!
+- **1-Click `✦ Try Demo Model`:** Bundled animated 3D Sci-Fi Crate built right inside the `.exe` so you can test the full workflow in seconds without hunting for a 3D file.
+- **New Iconic Lospec Retro Palettes:** Added **Resurrect 32** and **SLSO Sunset 8** alongside Smart Adaptive 32/16, SNES 32, Endesga 32, PICO-8, Sweetie 16, Cyberpunk 16, and GameBoy 4.
+- **Lit 2D Dynamic Light GIF + Engine Quick-Start Export:** Automatically exports a looping `*_Lit2D_Demo.gif` plus a copy-paste `README_2D_Lighting.txt` for **Godot 4 `CanvasTexture` + `PointLight2D`** and **Unity URP 2D `Sprite-Lit-Default`**.
 
 ---
 
 ## Key Features
+- **Drop Any 3D Asset:** `.blend`, `.fbx`, `.glb`, `.gltf`, or `.obj` (static or animated).
+- **3 Live Shading Styles:** Switch instantly (`< 50ms`) between **Pixel Art** (normal-guided cluster cleanup), **Flat Toon**, and **HD-2D**.
+- **Pixel-Aligned 2D Normal Maps:** Unit-renormalized camera-space 2D normal sheets built for dynamic lighting in Godot 4, Unity URP 2D, and Unreal Engine.
+- **Engine-Ready Exports:** Crisp PNG Sprite Sheets, 2D Normal Sheets, Looping Preview GIFs, Lit 2D Dynamic Light GIFs, Godot `.tres` SpriteFrames, and Atlas `.json`.
+- **100% Local & Offline:** Runs silently with your local free Blender (`3.x` – `5.x`) — no subscriptions, no cloud uploads, original files are never modified.
 
-- **1-Click Target Presets:**
-  - **RPG 8-Dir Pixel** (`128px · 8 Angles · Pro Detail + 2D Normal Map`)
-  - **Isometric HD Prop** (`128px · 4 True Isometric Angles`)
-  - **360° Turntable** (`16 Frames · Looping Promo GIF`)
-- **Static & Animated 3D Models:** Auto-detects keyframed & NLA animations and packs clean `Angles × Frames` grids automatically.
-- **Pixel-Aligned 2D Normal Maps:** Renders camera-space unit-renormalized normal sprite sheets ready for dynamic 2D lighting in **Godot 4** and **Unity URP 2D**.
-- **Instant Live Styling:** Cached base renders let you adjust **Sprite Size** (`64 / 96 / 128 / 256`), **Palette** (`Smart Adaptive 32/16`, `Full Color Crisp`, `SNES 32`, `Endesga 32`, `PICO-8`, `Sweetie 16`, `Cyberpunk 16`, `GameBoy 4`), **Shading Style**, **1px Pixel Outline**, **Crisp Detail Lines**, and **Bayer Dithering** live with zero waiting.
-- **Drop-In Game Engine Exports:** Exports transparent `_SpriteSheet.png`, `_NormalSheet.png`, `_Preview.gif`, optional individual frame PNGs, `_atlas.json`, and drop-in **Godot 4 `_SpriteFrames.tres`** without ever touching your original 3D files.
-
----
-
-## Download & Verification (`v1.0.0` — Windows 10/11 64-bit)
-
-Download directly from [**GitHub Releases**](https://github.com/Harshcodde/pixelsnap-studio/releases/tag/v1.0.0) or [**itch.io**](https://harshcodde.itch.io/pixelsnap-studio).
-
-| File | Size | SHA-256 |
-|---|---:|---|
-| `PixelSnapStudio.exe` | `36.14 MB` | `4A72B44D7C1D0521EB4EA1258DCD4A741B66BE40898AFB3A0CE56433F4A8888C` |
-
-> **Requirement:** Local install of free [Blender](https://www.blender.org/) (`3.x`, `4.x`, or `5.x` — auto-detected on startup).
+<div align="center">
+  <img src="docs/preview_lit2d_neon.png" alt="PixelSnap Studio v1.1 Live 2D Normal-Map Neon Light Preview" width="100%" />
+</div>
 
 ---
 
-## Part of the Free Harshcodde 3D Suite
-
-- **MeshPrep Studio** — 1-Click 3D Batch Optimizer for Roblox, Unity, Godot & Unreal: [itch.io](https://harshcodde.itch.io/meshprep-studio) · [GitHub](https://github.com/Harshcodde/meshprep-studio)
-- **TexPack Studio** — 100% Standalone PBR Texture Channel Packer (ORM / Unity Mask Map): [itch.io](https://harshcodde.itch.io/texpack-studio) · [GitHub](https://github.com/Harshcodde/texpack-studio)
-- **10+ Free Game-Ready 2K PBR 3D Models (CC BY 4.0):** [harshcodde.itch.io](https://harshcodde.itch.io/)
+## Requirements & SmartScreen Verification
+- **OS:** Windows 10 / 11 (64-bit)
+- **Dependency:** Free [Blender 4.0+](https://www.blender.org/) installed locally (auto-detected)
+- **Windows SmartScreen FAQ:** Because PixelSnap Studio is a free indie tool without a paid code-signing certificate, Windows SmartScreen may show a blue popup on first launch — click **More info → Run anyway**.
+- **Verified SHA-256 (`PixelSnapStudio.exe` v1.1.0):** `773C86E0DC93E396F812CA1E0D3A270952673DFA55522D758DDB2870B17D5F7F`
 
 ---
 
 ## License
+- **Executable:** Freeware for personal & commercial game development (do not redistribute or resell the executable itself).
+- **Your Outputs:** 100% yours to use and sell commercially with zero attribution required.
 
-**Proprietary — All Rights Reserved © 2026 Harsh Yadav (Harshcodde).**
-Free to download and use for personal and commercial game development — all sprite sheets, normal maps, GIFs, and metadata you create with PixelSnap Studio belong 100% to you. Redistribution, resale, or reverse-engineering of the application itself is prohibited. See [LICENSE](LICENSE).
+---
+
+## More Free Tools & 20 Free 2K PBR 3D Models by Harshcodde
+- **[MeshPrep Studio](https://harshcodde.itch.io/meshprep-studio)** — 1-click Blender → game-ready 3D batch optimizer (Roblox, Unity, Godot)
+- **[TexPack Studio](https://harshcodde.itch.io/texpack-studio)** — 100% standalone PBR channel packer (Unreal ORM, Godot ORM, Unity Mask Map)
+- **[Industrial & Warehouse 3D Pack (10 Models, 2K PBR)](https://harshcodde.itch.io/industrial-warehouse-3d-pack)** · **[Urban & City Street 3D Pack (10 Models, 2K PBR)](https://harshcodde.itch.io/urban-city-street-3d-pack)**
